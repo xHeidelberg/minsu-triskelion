@@ -16,7 +16,7 @@ export const site = {
   city: 'Bongabong, Oriental Mindoro',
   country: 'Philippines',
   mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Mindoro+State+University+Bongabong+Campus',
-  description: 'Tau Gamma Phi (ΤΓΦ) chapter at Mindoro State University - Bongabong, serving the campus and local community through fraternity, leadership, academic excellence, and service.',
+  description: 'Tau Gamma Phi (ΤΓΦ) Mindoro State University - Bongabong, serving the campus and local community through fraternity, leadership, academic excellence, and service.',
   keywords: [
     'Tau Gamma Phi',
     'Triskelion',
@@ -27,7 +27,8 @@ export const site = {
     'campus leadership organization',
     'community service Mindoro',
     'student recruitment Bongabong',
-    'Brotherhood service organization Philippines'
+    'Brotherhood service organization Philippines',
+    'MinSU Triskelion'
   ],
 };
 
@@ -212,6 +213,14 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    title: 'Project: Hapag',
+    category: 'Civic',
+    date: 'November 2026',
+    place: 'Mindoro State University - Bongabong Campus',
+    img: '/images/project/nov26.webp',
+    text: 'The Chapter, in partnership with the University Student Governement (USG), successfully conducted Project HAPAG, providing free, freshly prepared hot lugaw to students taking their examinations.'
+  },
   {
     title: 'Indigenous Community Relief Assistance',
     category: 'Logistics',
